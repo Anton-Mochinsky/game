@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://nu8ag6xhj3wa"]
+
+[ext_resource type="Script" uid="uid://dc8bvmdspppug" path="res://scripts/SkillData.gd" id="1_x21us"]
+
+[resource]
+script = ExtResource("1_x21us")
+skill_name = "Удар щитом"
+description = "Базовый удар костяным щитом по ближайшей цели."
+metadata/_custom_type_script = "uid://dc8bvmdspppug"

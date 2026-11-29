@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://7kox8avxmtgu"]
+
+[ext_resource type="Script" uid="uid://bgvpoqj3pw6b4" path="res://scripts/HubManager.gd" id="1_euht7"]
+
+[node name="HubScene" type="Control" unique_id=131186494]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_euht7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1433874553]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.101960786, 0.09411765, 0.11372549, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=954827216]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1836426205]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=487086749]
+layout_mode = 2
+text = "ОПЛОТ ВЛАСТЕЛИН"
+
+[node name="ResourcesLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1114922505]
+layout_mode = 2
+text = "Кости: 0 | Плоть: 0 | Души: 0"
+
+[node name="SquadLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=725020371]
+layout_mode = 2
+text = "Отряд: ..."
+
+[node name="BattleButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1738482827]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Выступить в бой"

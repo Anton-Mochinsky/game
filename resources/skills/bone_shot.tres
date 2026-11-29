@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SkillData" format=3 uid="uid://bd20tkadm6br"]
+
+[ext_resource type="Script" uid="uid://dc8bvmdspppug" path="res://scripts/SkillData.gd" id="1_h671n"]
+
+[resource]
+script = ExtResource("1_h671n")
+skill_name = "Костяной выстрел"
+damage_multiplier = 1.1
+target_type = 2
+metadata/_custom_type_script = "uid://dc8bvmdspppug"

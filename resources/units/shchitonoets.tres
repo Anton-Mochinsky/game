@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://dtuh5uhva4svx"]
+
+[ext_resource type="Script" uid="uid://cqlqcicl5yllr" path="res://scripts/UnitData.gd" id="1_agv8l"]
+[ext_resource type="Script" uid="uid://dc8bvmdspppug" path="res://scripts/SkillData.gd" id="2_p57n1"]
+[ext_resource type="Resource" uid="uid://nu8ag6xhj3wa" path="res://resources/skills/ud_kosti.tres" id="3_p57n1"]
+
+[resource]
+script = ExtResource("1_agv8l")
+unit_name = "Щитоносец"
+hp_per_unit = 65
+atk_per_unit = 9
+speed = 4
+skills = Array[ExtResource("2_p57n1")]([ExtResource("3_p57n1")])
+metadata/_custom_type_script = "uid://cqlqcicl5yllr"

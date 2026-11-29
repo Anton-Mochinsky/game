@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UnitData" format=3 uid="uid://ctuxynnbej6d2"]
+
+[ext_resource type="Script" uid="uid://cqlqcicl5yllr" path="res://scripts/UnitData.gd" id="1_tuqc2"]
+[ext_resource type="Script" uid="uid://dc8bvmdspppug" path="res://scripts/SkillData.gd" id="2_3gxnh"]
+[ext_resource type="Resource" uid="uid://bd20tkadm6br" path="res://resources/skills/bone_shot.tres" id="3_3gxnh"]
+
+[resource]
+script = ExtResource("1_tuqc2")
+unit_name = "Костяной лучник"
+hp_per_unit = 35
+atk_per_unit = 12
+speed = 7
+skills = Array[ExtResource("2_3gxnh")]([ExtResource("3_3gxnh")])
+metadata/_custom_type_script = "uid://cqlqcicl5yllr"
