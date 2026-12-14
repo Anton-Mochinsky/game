@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("1_agv8l")
 unit_name = "Щитоносец"
-hp_per_unit = 65
+hp_per_unit = 650
 atk_per_unit = 9
 speed = 4
 skills = Array[ExtResource("2_p57n1")]([ExtResource("3_p57n1")])

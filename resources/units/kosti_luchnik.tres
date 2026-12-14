@@ -4,11 +4,32 @@
 [ext_resource type="Script" uid="uid://dc8bvmdspppug" path="res://scripts/SkillData.gd" id="2_3gxnh"]
 [ext_resource type="Resource" uid="uid://bd20tkadm6br" path="res://resources/skills/bone_shot.tres" id="3_3gxnh"]
 
+[sub_resource type="Resource" id="Resource_gkmpl"]
+script = ExtResource("2_3gxnh")
+skill_name = "Яд по ногам"
+damage_type = 9
+aim_mode = 0
+fixed_body_part = "legs"
+status_effect_id = "poison"
+base_status_chance = 0.85
+status_duration = 2
+metadata/_custom_type_script = "uid://dc8bvmdspppug"
+
+[sub_resource type="Resource" id="Resource_3mvhd"]
+script = ExtResource("2_3gxnh")
+skill_name = "Тест залп холода"
+damage_multiplier = 0.85
+target_type = 4
+damage_type = 5
+aim_mode = 2
+falloff_by_ring = Array[float]([1.0, 0.75, 0.5])
+metadata/_custom_type_script = "uid://dc8bvmdspppug"
+
 [resource]
 script = ExtResource("1_tuqc2")
 unit_name = "Костяной лучник"
-hp_per_unit = 35
+hp_per_unit = 350
 atk_per_unit = 12
 speed = 7
-skills = Array[ExtResource("2_3gxnh")]([ExtResource("3_3gxnh")])
+skills = Array[ExtResource("2_3gxnh")]([ExtResource("3_3gxnh"), SubResource("Resource_gkmpl"), SubResource("Resource_3mvhd")])
 metadata/_custom_type_script = "uid://cqlqcicl5yllr"

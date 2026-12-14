@@ -9,6 +9,7 @@ script = ExtResource("1_5qcg3")
 offset_left = -45.0
 offset_top = -120.0
 offset_right = 45.0
+mouse_filter = 2
 
 [node name="HighlightFrame" type="ColorRect" parent="." unique_id=504696375]
 visible = false

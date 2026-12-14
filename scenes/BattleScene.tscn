@@ -1,11 +1,16 @@
 [gd_scene format=3 uid="uid://dy2sksfbaivec"]
 
 [ext_resource type="Script" uid="uid://bvf0kos7qu27l" path="res://scenes/BattleScene.gd" id="1_ltshs"]
-[ext_resource type="Resource" uid="uid://dtuh5uhva4svx" path="res://resources/units/shchitonoets.tres" id="2_gkmpl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oeybl"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.8193202, 0.8193202, 0.8193202, 1)
 
 [node name="BattleScene" type="Node2D" unique_id=1867660531]
 script = ExtResource("1_ltshs")
-test_unit = ExtResource("2_gkmpl")
 
 [node name="PlayerSlots" type="Node2D" parent="." unique_id=134233205]
 
@@ -36,6 +41,55 @@ position = Vector2(1460, 430)
 position = Vector2(1460, 650)
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1838514463]
+
+[node name="ResultPanel" type="PanelContainer" parent="UI" unique_id=263288346]
+custom_minimum_size = Vector2(800, 520)
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -75.0
+offset_right = 75.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_oeybl")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/ResultPanel" unique_id=1441073056]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="UI/ResultPanel/VBoxContainer" unique_id=197768441]
+layout_mode = 2
+text = "В Оплот"
+
+[node name="ResultTabs" type="TabContainer" parent="UI/ResultPanel/VBoxContainer" unique_id=944989080]
+layout_mode = 2
+current_tab = 0
+tab_0/title = "Итоги"
+tab_1/title = "Аналитика"
+
+[node name="SummaryTab" type="VBoxContainer" parent="UI/ResultPanel/VBoxContainer/ResultTabs" unique_id=1442612747]
+layout_mode = 2
+metadata/_tab_index = 0
+metadata/_tab_name = "Итоги"
+
+[node name="PlaceholderLabel" type="Label" parent="UI/ResultPanel/VBoxContainer/ResultTabs/SummaryTab" unique_id=1137671716]
+layout_mode = 2
+text = "Бойцы, опыт и лут"
+
+[node name="AnalyticsTab" type="VBoxContainer" parent="UI/ResultPanel/VBoxContainer/ResultTabs" unique_id=1514148264]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+metadata/_tab_name = "Аналитика"
+
+[node name="PlaceholderLabel" type="Label" parent="UI/ResultPanel/VBoxContainer/ResultTabs/AnalyticsTab" unique_id=82115250]
+layout_mode = 2
+text = "Цифры урона, лечения и убийств"
+
+[node name="ReturnHubButton" type="Button" parent="UI/ResultPanel/VBoxContainer" unique_id=1763765295]
+layout_mode = 2
+text = "В Оплот"
 
 [node name="BottomPanel" type="PanelContainer" parent="UI" unique_id=90465087]
 offset_left = 460.0
